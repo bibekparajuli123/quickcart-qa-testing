@@ -1,4 +1,4 @@
-# QA Internship – QuickCart Testing Project
+# QuickCart Testing Project
 
 This repo has the work I did for my QA / Software Testing internship. The whole project is built around one made-up e-commerce website called **QuickCart**, where users can browse products, add them to a cart, place orders and pay online. There is also an admin panel for managing products and orders.
 
@@ -7,29 +7,8 @@ Nothing here is tested against a real application. The idea is to practise the p
 ## What's inside
 
 ```
-.
-├── Week1_Test_Plan/
-│   └── QuickCart_Test_Plan_Week1.docx
-├── Week2_Test_Cases/
-│   ├── QuickCart_TestCases_Login_Registration.xlsx
-│   └── QuickCart_TestCases_Shopping_Cart.xlsx
-└── README.md
-```
-
-## Week 1 – Test Planning and Strategy
-
-**File:** `QuickCart_Test_Plan_Week1.docx`
-
-The test plan for QuickCart. It covers:
-
-- the functional and non-functional requirements of the app
-- test objectives and success criteria
-- what is in scope and out of scope
-- manual and automated testing approach (Selenium, TestNG, Postman, JMeter, OWASP ZAP, Jenkins)
-- people, hardware, software and test environments
-- an 8-week schedule with milestones and entry/exit criteria
-- a risk table with mitigation for each risk
-- how defects will be handled in JIRA
+├── QuickCart_TestCases_Login_Registration.xlsx
+└── QuickCart_TestCases_Shopping_Cart.xlsx
 
 ## Week 2 – Test Case Design and Documentation
 
